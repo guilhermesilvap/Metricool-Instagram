@@ -1,0 +1,17 @@
+API, CRM e integração: você já ouviu esses nomes, mas sabe o que cada um faz na sua empresa?
+
+Automação de processos começa por entender 3 termos. Traduzimos sem jargão:
+
+CRM → é a agenda de clientes da empresa. Guarda contato, conversas, orçamentos e em que pé está cada venda, para ninguém esquecer de dar retorno.
+
+API → é o garçom entre dois sistemas. Leva o pedido de um lado e volta com a resposta. É assim que um site calcula o frete consultando a transportadora.
+
+Integração → é quando os sistemas conversam sozinhos, usando essas APIs. O pedido do site entra no estoque e na planilha sem ninguém copiar e colar.
+
+A Bifrost faz essa ligação entre site, WhatsApp, planilha e sistema. Orçamento sem custo pelo direct.
+
+Salva para consultar depois e envia para o seu sócio. Qual termo de tecnologia você quer que a gente traduza no próximo? Comenta aqui.
+
+Fotos: Martin Katler / Unsplash · Kelly Sikkema / Unsplash · Martin Baron / Unsplash · Sebastian Schuster / Unsplash
+
+#automacaodeprocessos #integracaodesistemas #crm #api #gestaoempresarial
