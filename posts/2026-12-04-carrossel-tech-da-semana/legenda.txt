@@ -1,0 +1,22 @@
+Agentes de IA que fazem tarefas por você chegaram de graça no Brasil. Veja o que Google e OpenAI liberaram nesta semana e como usar no seu negócio.
+
+1. Google: Tarefas do Gemini de graça no Brasil
+Na quarta (02/12), o Google liberou sem custo a função Tarefas (Tasks) do Gemini para os usuários no Brasil. Ela trabalha em segundo plano: organiza e-mails, marca compromissos na agenda e procura cupons sem você precisar ficar com o app aberto.
+Para usar, é só trocar a chave de "Chat" para "Tarefa" na tela inicial do Gemini. Antes de uma compra, pagamento ou ação importante, ele para e pede a sua aprovação.
+
+2. OpenAI: agentes pessoais no plano Plus
+Também na quarta (02/12), a OpenAI começou a liberar os Dots, seus agentes pessoais, para quem assina o ChatGPT Plus. Cada Dot usa um computador virtual próprio para pesquisar e executar tarefas, e se conecta a serviços como Gmail, Google Drive e Slack.
+O app ganhou uma aba para conversar com o agente e uma tela para acompanhar e parar o que ele está fazendo.
+
+3. Como testar sem dor de cabeça
+Comece por tarefas que se repetem, revise tudo antes de aprovar pagamentos e envios e escreva o passo a passo do que você quer. E lembre: a IA também pesquisa empresas. Horário, serviços e contato claros no seu site ajudam você a ser encontrado.
+
+A Bifrost cria sites institucionais rápidos e claros, feitos para o cliente (e a IA dele) achar o que precisa.
+
+Salve para testar com calma e envie para o sócio. Já usou alguma IA que faz tarefas? Comenta SIM ou AINDA NÃO.
+Siga @bifrosttech para mais tecnologia para o seu negócio.
+
+Fontes: Olhar Digital (02/12/2026) e TechCrunch (02/12/2026).
+Fotos: Hans / Unsplash · Sven Mieke / Unsplash · Anton / Unsplash · Kelly Sikkema / Unsplash
+
+#siteinstitucional #inteligenciaartificial #gemini #chatgpt #pequenasempresas

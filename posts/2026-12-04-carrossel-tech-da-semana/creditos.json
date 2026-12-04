@@ -1,0 +1,30 @@
+{
+ "foto-1.jpg": {
+  "fonte": "Unsplash",
+  "id": "bZD2E08iKCc",
+  "autor": "Hans",
+  "autor_url": "https://unsplash.com/@hansphoto?utm_source=bifrost&utm_medium=referral",
+  "pagina": "https://unsplash.com/photos/black-laptop-computer-on-brown-wooden-table-bZD2E08iKCc"
+ },
+ "foto-2.jpg": {
+  "fonte": "Unsplash",
+  "id": "JHFgqRGx350",
+  "autor": "Sven Mieke",
+  "autor_url": "https://unsplash.com/@sxoxm?utm_source=bifrost&utm_medium=referral",
+  "pagina": "https://unsplash.com/photos/a-man-holding-a-cell-phone-next-to-a-vase-of-flowers-JHFgqRGx350"
+ },
+ "foto-3.jpg": {
+  "fonte": "Unsplash",
+  "id": "S87JjpF0bvY",
+  "autor": "Anton",
+  "autor_url": "https://unsplash.com/@uniqueton?utm_source=bifrost&utm_medium=referral",
+  "pagina": "https://unsplash.com/photos/persons-hand-on-black-and-silver-laptop-computer-S87JjpF0bvY"
+ },
+ "foto-4.jpg": {
+  "fonte": "Unsplash",
+  "id": "iiaUVel-cJE",
+  "autor": "Kelly Sikkema",
+  "autor_url": "https://unsplash.com/@kellysikkema?utm_source=bifrost&utm_medium=referral",
+  "pagina": "https://unsplash.com/photos/white-spiral-notebook-beside-orange-pen-iiaUVel-cJE"
+ }
+}
